@@ -1,0 +1,27 @@
+# Arduino
+*.elf
+*.hex
+*.bin
+*.lock
+*.map
+*.o
+*.a
+*.d
+*.out
+*.part
+*.s
+*.sym
+*.hi
+*.ld
+*.o
+*.obj
+*.so
+*.tlog
+*.tmp
+*.log
+*.pde
+*.d
+/build/
+/.vscode/
+.DS_Store
+Thumbs.db
